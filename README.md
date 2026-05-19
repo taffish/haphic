@@ -8,6 +8,11 @@ assemblies.
 This app packages HapHiC `1.0.7` and exposes the upstream `haphic` command
 through the versioned `taf-haphic` wrapper.
 
+Release `1.0.7-r2` is a help-only TAFFISH update. It keeps the upstream
+software, Dockerfile, runtime dependencies, smoke tests, and command behavior
+unchanged from `1.0.7-r1`, and refreshes the terminal `taf-haphic --help`
+text.
+
 ## Installation
 
 Install from the public TAFFISH Hub index:
@@ -20,7 +25,7 @@ taf install haphic
 Install the exact release:
 
 ```sh
-taf install haphic 1.0.7-r1
+taf install haphic 1.0.7-r2
 ```
 
 For local testing before publication:
@@ -198,9 +203,9 @@ host and site configuration.
 ```text
 name: haphic
 command: taf-haphic
-version: 1.0.7-r1
+version: 1.0.7-r2
 kind: tool
-image: ghcr.io/taffish/haphic:1.0.7-r1
+image: ghcr.io/taffish/haphic:1.0.7-r2
 native platforms: linux/amd64
 ```
 

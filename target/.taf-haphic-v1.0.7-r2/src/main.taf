@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/haphic:1.0.7-r2$@[docker/podman: --platform linux/amd64]>
+haphic ::*ARGV*::
